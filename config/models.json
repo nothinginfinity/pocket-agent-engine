@@ -1,0 +1,55 @@
+{
+  "_comment": "Model registry — maps capability requests to providers and models. Agents never hardcode a model; they request a capability. The engine routes to the right provider.",
+  "capabilities": {
+    "cheap-classifier": {
+      "description": "Fast classification, routing decisions, simple summaries",
+      "provider": "groq",
+      "model": "llama-3.1-8b-instant",
+      "costTier": "free",
+      "envKey": "GROQ_API_KEY"
+    },
+    "cheap-summarizer": {
+      "description": "Summarization, compression, tag extraction",
+      "provider": "groq",
+      "model": "llama-3.3-70b-versatile",
+      "costTier": "low",
+      "envKey": "GROQ_API_KEY"
+    },
+    "code-implementation": {
+      "description": "Writing, refactoring, and debugging code",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "costTier": "medium",
+      "envKey": "ANTHROPIC_API_KEY"
+    },
+    "deep-reasoning": {
+      "description": "Architecture decisions, hard debugging, multi-step planning",
+      "provider": "openai",
+      "model": "o3",
+      "costTier": "high",
+      "envKey": "OPENAI_API_KEY"
+    },
+    "final-review": {
+      "description": "High-stakes review, spec writing, critical decisions",
+      "provider": "anthropic",
+      "model": "claude-opus-4-5",
+      "costTier": "high",
+      "envKey": "ANTHROPIC_API_KEY"
+    },
+    "web-research": {
+      "description": "Real-time web search, current events, external data lookup",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "costTier": "low",
+      "envKey": "PERPLEXITY_API_KEY"
+    },
+    "local-fast": {
+      "description": "Offline inference, privacy-sensitive tasks, no API cost",
+      "provider": "ollama",
+      "model": "llama3.2",
+      "costTier": "free",
+      "envKey": null,
+      "baseUrl": "http://localhost:11434"
+    }
+  }
+}

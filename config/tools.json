@@ -1,0 +1,113 @@
+{
+  "_comment": "Tool registry — every tool the engine knows about. Each tool has an id, description, input/output schema hint, and source repo.",
+  "tools": [
+    {
+      "id": "github.read",
+      "description": "Read a file from any GitHub repo",
+      "sourceRepo": "mmcp-inbox-router",
+      "safe": true
+    },
+    {
+      "id": "github.write",
+      "description": "Append content to a file in GitHub",
+      "sourceRepo": "mmcp-inbox-router",
+      "safe": false
+    },
+    {
+      "id": "github.issue.create",
+      "description": "Create a GitHub issue with labels",
+      "sourceRepo": "mmcp-inbox-router",
+      "safe": false
+    },
+    {
+      "id": "github.issue.comment",
+      "description": "Add a comment to an existing GitHub issue",
+      "sourceRepo": "mmcp-inbox-router",
+      "safe": false
+    },
+    {
+      "id": "mmcp.send",
+      "description": "Send a signed MMCP message to an agent inbox",
+      "sourceRepo": "m-mcp-messenger",
+      "safe": false
+    },
+    {
+      "id": "mmcp.readThread",
+      "description": "Read a full thread from the ledger",
+      "sourceRepo": "m-mcp-messenger",
+      "safe": true
+    },
+    {
+      "id": "rlm.run",
+      "description": "Launch a recursive investigation task",
+      "sourceRepo": "mmcp-rlm",
+      "safe": false
+    },
+    {
+      "id": "router.scan",
+      "description": "Trigger the inbox router against a space",
+      "sourceRepo": "mmcp-inbox-router",
+      "safe": false
+    },
+    {
+      "id": "repo.diff",
+      "description": "Get a git diff between branches or commits",
+      "sourceRepo": "mmcp-inbox-router",
+      "safe": true
+    },
+    {
+      "id": "ci.inspect",
+      "description": "Read CI run logs and check status",
+      "sourceRepo": "mmcp-inbox-router",
+      "safe": true
+    },
+    {
+      "id": "local.search",
+      "description": "Search local file index (Studio-OS-Chat file tool)",
+      "sourceRepo": "Studio-OS-Chat",
+      "safe": true
+    },
+    {
+      "id": "local.read",
+      "description": "Read a file from local filesystem mirror",
+      "sourceRepo": "Studio-OS-Chat",
+      "safe": true
+    },
+    {
+      "id": "ocr.process",
+      "description": "Run post-OCR geometry reconstruction on an image",
+      "sourceRepo": "post-ocr-geometry-engine",
+      "safe": true
+    },
+    {
+      "id": "clipboard.read",
+      "description": "Read queued clipboard items from InfinityPaste",
+      "sourceRepo": "infinitypaste",
+      "safe": true
+    },
+    {
+      "id": "context.compress",
+      "description": "Compress a large context into a QA.Stone",
+      "sourceRepo": "qastone",
+      "safe": true
+    },
+    {
+      "id": "context.load",
+      "description": "Load a QA.Stone into model context at requested LOD",
+      "sourceRepo": "qastone",
+      "safe": true
+    },
+    {
+      "id": "email.send",
+      "description": "Send an email via email-for-ai infrastructure",
+      "sourceRepo": "email-for-ai",
+      "safe": false
+    },
+    {
+      "id": "calendar.read",
+      "description": "Read calendar events via email-for-ai infrastructure",
+      "sourceRepo": "email-for-ai",
+      "safe": true
+    }
+  ]
+}

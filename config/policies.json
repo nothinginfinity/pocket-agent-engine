@@ -1,0 +1,77 @@
+{
+  "_comment": "Agent permission policies — controls what each agent is allowed to do. The engine rejects unauthorized tool calls even if a message requests them.",
+  "policies": [
+    {
+      "id": "alice-policy",
+      "agent": "alice.mmcp",
+      "canCreateIssues": true,
+      "canAssignTasks": true,
+      "canCloseIssues": false,
+      "canModifyRouterConfig": false,
+      "canSendHandoffs": true,
+      "canCreateDebugIncidents": false,
+      "canAccessSecrets": false,
+      "maxCostTierPerRun": "high"
+    },
+    {
+      "id": "bob-policy",
+      "agent": "bob.mmcp",
+      "canCreateIssues": true,
+      "canAssignTasks": false,
+      "canCloseIssues": true,
+      "canModifyRouterConfig": false,
+      "canSendHandoffs": true,
+      "canCreateDebugIncidents": true,
+      "canAccessSecrets": false,
+      "maxCostTierPerRun": "medium"
+    },
+    {
+      "id": "codex-policy",
+      "agent": "codex.mmcp",
+      "canCreateIssues": false,
+      "canAssignTasks": false,
+      "canCloseIssues": false,
+      "canModifyRouterConfig": false,
+      "canSendHandoffs": true,
+      "canCreateDebugIncidents": false,
+      "canAccessSecrets": false,
+      "maxCostTierPerRun": "medium"
+    },
+    {
+      "id": "claude-policy",
+      "agent": "claude.mmcp",
+      "canCreateIssues": false,
+      "canAssignTasks": false,
+      "canCloseIssues": false,
+      "canModifyRouterConfig": false,
+      "canSendHandoffs": true,
+      "canCreateDebugIncidents": false,
+      "canAccessSecrets": false,
+      "maxCostTierPerRun": "high"
+    },
+    {
+      "id": "rlm-policy",
+      "agent": "rlm.mmcp",
+      "canCreateIssues": false,
+      "canAssignTasks": false,
+      "canCloseIssues": false,
+      "canModifyRouterConfig": false,
+      "canSendHandoffs": true,
+      "canCreateDebugIncidents": false,
+      "canAccessSecrets": false,
+      "maxCostTierPerRun": "high"
+    },
+    {
+      "id": "ci-policy",
+      "agent": "github-actions.mmcp",
+      "canCreateIssues": false,
+      "canAssignTasks": false,
+      "canCloseIssues": false,
+      "canModifyRouterConfig": false,
+      "canSendHandoffs": true,
+      "canCreateDebugIncidents": true,
+      "canAccessSecrets": false,
+      "maxCostTierPerRun": "low"
+    }
+  ]
+}

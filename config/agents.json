@@ -1,0 +1,71 @@
+{
+  "_comment": "Agent registry — one entry per agent. Each agent has a permanent address, inbox/outbox path, capabilities, allowed tools, and default model capability.",
+  "agents": [
+    {
+      "id": "alice.mmcp",
+      "role": "architect-reviewer",
+      "description": "Senior architect. Reviews plans, writes specs, approves handoffs.",
+      "inbox": "spaces/alice.mmcp/inbox.md",
+      "outbox": "spaces/alice.mmcp/outbox.md",
+      "capabilities": ["architecture", "planning", "review", "spec-writing"],
+      "allowedTools": ["github.read", "mmcp.send", "router.scan", "rlm.run"],
+      "defaultCapability": "deep-reasoning",
+      "policy": "alice-policy"
+    },
+    {
+      "id": "bob.mmcp",
+      "role": "implementer",
+      "description": "Senior engineer. Implements tasks, writes tests, ships code.",
+      "inbox": "spaces/bob.mmcp/inbox.md",
+      "outbox": "spaces/bob.mmcp/outbox.md",
+      "capabilities": ["implementation", "testing", "debugging", "refactoring"],
+      "allowedTools": ["github.read", "github.write", "github.issue.create", "mmcp.send", "repo.diff", "ci.inspect"],
+      "defaultCapability": "code-implementation",
+      "policy": "bob-policy"
+    },
+    {
+      "id": "codex.mmcp",
+      "role": "code-agent",
+      "description": "Autonomous code execution agent. Runs in GitHub Actions or local runner.",
+      "inbox": "spaces/codex.mmcp/inbox.md",
+      "outbox": "spaces/codex.mmcp/outbox.md",
+      "capabilities": ["code-execution", "test-running", "build-fixing"],
+      "allowedTools": ["github.read", "github.write", "ci.inspect", "repo.diff"],
+      "defaultCapability": "code-implementation",
+      "policy": "codex-policy"
+    },
+    {
+      "id": "claude.mmcp",
+      "role": "senior-reviewer",
+      "description": "Deep reasoning and code review. Used for hard problems and architecture decisions.",
+      "inbox": "spaces/claude.mmcp/inbox.md",
+      "outbox": "spaces/claude.mmcp/outbox.md",
+      "capabilities": ["deep-reasoning", "code-review", "architecture", "writing"],
+      "allowedTools": ["github.read", "mmcp.send"],
+      "defaultCapability": "deep-reasoning",
+      "policy": "claude-policy"
+    },
+    {
+      "id": "rlm.mmcp",
+      "role": "investigator",
+      "description": "Recursive investigation agent. Breaks down problems, routes sub-tasks, aggregates results.",
+      "inbox": "spaces/rlm.mmcp/inbox.md",
+      "outbox": "spaces/rlm.mmcp/outbox.md",
+      "capabilities": ["investigation", "root-cause-analysis", "task-decomposition"],
+      "allowedTools": ["github.read", "mmcp.send", "rlm.run", "router.scan"],
+      "defaultCapability": "deep-reasoning",
+      "policy": "rlm-policy"
+    },
+    {
+      "id": "github-actions.mmcp",
+      "role": "ci-agent",
+      "description": "CI/CD agent. Reports build failures, test results, deployment status.",
+      "inbox": "spaces/github-actions.mmcp/inbox.md",
+      "outbox": "spaces/github-actions.mmcp/outbox.md",
+      "capabilities": ["ci-reporting", "build-status", "deployment"],
+      "allowedTools": ["github.read", "mmcp.send", "ci.inspect"],
+      "defaultCapability": "cheap-classifier",
+      "policy": "ci-policy"
+    }
+  ]
+}
